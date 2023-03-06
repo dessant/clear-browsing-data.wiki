@@ -34,7 +34,7 @@ build the extension for the intended browser.
 ```shell
 # clone repository (replace <version>)
 git clone --depth 1 --branch v<version> https://github.com/dessant/clear-browsing-data.git
-cd web-archives
+cd clear-browsing-data
 
 # install dependencies
 npm install --legacy-peer-deps
